@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>משחק לימוד Java</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+
+    <header class="hero">
+      <div class="hero-inner">
+        <p class="kicker">משחק לימוד אינטראקטיבי</p>
+        <h1>Java בפועל: תנאים, לולאות, מערכים, פונקציות ומחרוזות</h1>
+        <p class="sub">
+          פתרו שאלות, השלימו קוד חסר ובדקו את עצמכם עם מאגר מילים לכל שאלה.
+        </p>
+      </div>
+    </header>
+
+    <main class="app" id="app">
+      <aside class="topics" aria-label="נושאים">
+        <h2>נושאים</h2>
+        <div class="topic-list" id="topic-list"></div>
+      </aside>
+
+      <section class="card" aria-live="polite">
+        <div class="card-header">
+          <div>
+            <h2 id="topic-title">בחרו נושא</h2>
+            <p class="progress" id="progress">—</p>
+          </div>
+          <div class="nav">
+            <button class="ghost" id="prev-btn" type="button">הקודם</button>
+            <button class="ghost" id="next-btn" type="button">הבא</button>
+          </div>
+        </div>
+
+        <div class="prompt" id="prompt">בחרו נושא כדי להתחיל.</div>
+
+        <div class="code-area">
+          <div class="code-header">
+            <span>השלמת קוד</span>
+            <div class="actions">
+              <button class="ghost" id="reset-btn" type="button">נקה</button>
+              <button class="primary" id="check-btn" type="button">בדוק תשובה</button>
+            </div>
+          </div>
+          <pre><code id="code-block"></code></pre>
+        </div>
+
+        <div class="word-bank">
+          <div class="word-bank-header">
+            <h3>מאגר מילים</h3>
+            <p class="hint" id="bank-hint">בחרו מילה וגררו אל החסר בקוד, או לחצו ואז על החסר.</p>
+          </div>
+          <div class="word-list" id="word-list"></div>
+        </div>
+
+        <div class="feedback" id="feedback" role="status"></div>
+        <div class="explanation" id="explanation"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>אפשר לערוך את הקובץ <span class="file">questions.js</span> כדי לעדכן או להוסיף שאלות.</p>
+    </footer>
+
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
